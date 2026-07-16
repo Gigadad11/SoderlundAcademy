@@ -1,0 +1,449 @@
+{
+  "id": "phase4",
+  "name": "4th-6th Grade Equivalent",
+  "ageRange": "9-12",
+  "gradeEquivalent": "4th-6th",
+  "description": "Upper elementary curriculum for ages 9-12, covering advanced arithmetic, writing, and science.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "multiplication_large",
+          "name": "Multi-Digit Multiplication",
+          "description": "Multiply multi-digit numbers using standard algorithm",
+          "milestoneAge": 10,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve: 347 × 23 = ?",
+            "Solve: 506 × 48 = ?",
+            "Estimate the product of 392 × 61, then solve exactly"
+          ],
+          "prerequisites": ["phase3.math.multiplication_facts"],
+          "resources": ["Multi-digit multiplication practice", "Khan Academy", "Math Mammoth"]
+        },
+        {
+          "id": "long_division",
+          "name": "Long Division",
+          "description": "Perform long division with remainders",
+          "milestoneAge": 10,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve: 847 ÷ 7 = ?",
+            "Solve: 1,296 ÷ 24 = ?",
+            "A baker has 365 cookies to pack equally in boxes of 12. How many boxes? How many left over?"
+          ],
+          "prerequisites": ["phase3.math.division_intro", "multiplication_large"],
+          "resources": ["Long division practice", "Khan Academy", "Math Mammoth"]
+        },
+        {
+          "id": "decimals",
+          "name": "Decimals",
+          "description": "Read, write, add, subtract, multiply, and divide decimals",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Add: 3.47 + 12.8 = ?",
+            "Subtract: 15.3 - 6.75 = ?",
+            "Multiply: 2.5 × 4.2 = ?"
+          ],
+          "prerequisites": ["phase3.math.place_value_1000"],
+          "resources": ["Decimal place value charts", "Khan Academy decimals", "Real-world money problems"]
+        },
+        {
+          "id": "fractions_operations",
+          "name": "Fraction Operations",
+          "description": "Add, subtract, multiply, and divide fractions",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Add: 3/4 + 1/6 = ?",
+            "Multiply: 2/3 × 3/5 = ?",
+            "Divide: 3/4 ÷ 1/2 = ?"
+          ],
+          "prerequisites": ["phase3.math.fractions_basic"],
+          "resources": ["Fraction manipulatives", "Khan Academy fractions", "Singapore Math"]
+        },
+        {
+          "id": "percentages",
+          "name": "Percentages",
+          "description": "Convert between fractions, decimals, and percentages; calculate percentages",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Convert 3/4 to a decimal and a percentage",
+            "What is 30% of 80?",
+            "A shirt costs $25. It's 20% off. What is the sale price?"
+          ],
+          "prerequisites": ["fractions_operations", "decimals"],
+          "resources": ["Percentage worksheets", "Real-world percent problems", "Khan Academy"]
+        },
+        {
+          "id": "ratios_proportions",
+          "name": "Ratios and Proportions",
+          "description": "Understand and apply ratios and proportions",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "If 3 pencils cost $1.50, how much do 7 pencils cost?",
+            "Write the ratio of boys to girls in a class of 15 boys and 12 girls",
+            "Is 2/3 = 6/9? How do you know?"
+          ],
+          "prerequisites": ["fractions_operations"],
+          "resources": ["Ratio and proportion worksheets", "Khan Academy", "Real-world ratio problems"]
+        },
+        {
+          "id": "pre_algebra_expressions",
+          "name": "Pre-Algebra Expressions",
+          "description": "Evaluate algebraic expressions; solve one-step equations",
+          "milestoneAge": 12,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Evaluate 3x + 5 when x = 4",
+            "Solve for x: x + 7 = 15",
+            "Solve for y: 3y = 24"
+          ],
+          "prerequisites": ["ratios_proportions"],
+          "resources": ["Pre-algebra workbooks", "Khan Academy pre-algebra", "Singapore Math 6"]
+        },
+        {
+          "id": "geometry_area_volume",
+          "name": "Area and Volume",
+          "description": "Calculate area and perimeter of complex shapes; volume of rectangular prisms",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Find the area of a triangle with base 8cm and height 6cm",
+            "Calculate the volume of a box that is 5×4×3 inches",
+            "Find the area of this composite shape (L-shape)"
+          ],
+          "prerequisites": ["phase3.math.geometry_perimeter"],
+          "resources": ["Geometry workbooks", "Khan Academy geometry", "Graph paper activities"]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "description": "Calculate mean, median, mode, and range; interpret data sets",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Find the mean, median, mode, and range of: 4, 7, 3, 9, 7, 2, 8",
+            "Which measure of center best describes this data set? Why?",
+            "Create a stem-and-leaf plot for this data"
+          ],
+          "prerequisites": ["phase3.math.data_graphs"],
+          "resources": ["Statistics worksheets", "Khan Academy statistics", "Real data analysis projects"]
+        },
+        {
+          "id": "coordinate_plane",
+          "name": "Coordinate Plane",
+          "description": "Plot and interpret points on a coordinate plane",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Plot the point (3, -2) on this coordinate plane",
+            "What are the coordinates of this point?",
+            "Plot these 4 points and connect them to make a rectangle"
+          ],
+          "prerequisites": ["pre_algebra_expressions"],
+          "resources": ["Coordinate plane worksheets", "Graphing games", "Khan Academy"]
+        },
+        {
+          "id": "negative_numbers",
+          "name": "Negative Numbers",
+          "description": "Understand and perform operations with negative numbers",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Calculate: -5 + 8 = ?",
+            "Calculate: 3 - (-4) = ?",
+            "Order these numbers from least to greatest: -3, 5, -7, 2, 0"
+          ],
+          "prerequisites": ["pre_algebra_expressions"],
+          "resources": ["Number line with negatives", "Integer operations worksheets", "Khan Academy"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "literature_analysis",
+          "name": "Literature Analysis",
+          "description": "Analyze theme, character development, conflict, and point of view",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "What is the theme of this story? Use evidence from the text.",
+            "How did the main character change from the beginning to the end?",
+            "What type of conflict is in this story: person vs person, person vs nature, or person vs self?"
+          ],
+          "prerequisites": ["phase3.language.reading_comprehension_deep"],
+          "resources": ["Literature guides", "Novel studies", "Reading journals"]
+        },
+        {
+          "id": "nonfiction_analysis",
+          "name": "Nonfiction Analysis",
+          "description": "Distinguish fact from opinion; evaluate source credibility",
+          "milestoneAge": 11,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Is this statement a fact or opinion? 'Dogs are better pets than cats.'",
+            "How would you check if this website is a reliable source?",
+            "Find 3 facts and 2 opinions in this article"
+          ],
+          "prerequisites": ["phase3.language.research_skills"],
+          "resources": ["Media literacy activities", "Fact vs opinion sorting", "Website evaluation guides"]
+        },
+        {
+          "id": "research_paper",
+          "name": "Research Paper",
+          "description": "Write a 3-5 page research paper with citations using MLA/APA basics",
+          "milestoneAge": 12,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a 3-page research paper on a topic of your choice using at least 3 sources",
+            "Cite your sources correctly at the end of your paper",
+            "Does your paper have an introduction, body paragraphs, and conclusion?"
+          ],
+          "prerequisites": ["phase3.language.research_skills", "phase3.language.writing_paragraphs"],
+          "resources": ["Research paper guides", "MLA citation format", "Writing curriculum"]
+        },
+        {
+          "id": "persuasive_writing",
+          "name": "Persuasive Writing",
+          "description": "Write persuasive essays with evidence-based arguments",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a persuasive essay arguing for year-round school (or against)",
+            "Does your essay have a clear position, supporting arguments, and a call to action?",
+            "Find the strongest and weakest arguments in this persuasive essay"
+          ],
+          "prerequisites": ["phase3.language.writing_paragraphs"],
+          "resources": ["Persuasive writing curriculum", "Opinion essay examples", "Debate preparation"]
+        },
+        {
+          "id": "vocabulary_advanced",
+          "name": "Advanced Vocabulary",
+          "description": "Use Greek and Latin roots; build academic vocabulary",
+          "milestoneAge": 11,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "The root 'bio' means life. What might 'biography' mean?",
+            "Define 'mitigate' using context and word roots",
+            "Match these academic vocabulary words to their definitions"
+          ],
+          "prerequisites": ["phase3.language.vocabulary_context"],
+          "resources": ["Vocabulary Cartoons", "Latin/Greek root lists", "Academic word lists"]
+        },
+        {
+          "id": "grammar_advanced",
+          "name": "Advanced Grammar",
+          "description": "Understand sentence structure, clauses, phrases, and proper comma usage",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Identify the independent and dependent clause in this sentence",
+            "Is this a phrase or a clause? Why?",
+            "Correct the comma errors in this paragraph"
+          ],
+          "prerequisites": ["phase3.language.grammar_basic"],
+          "resources": ["Grammar workbooks", "Daily oral language practice", "Write Source"]
+        },
+        {
+          "id": "public_speaking",
+          "name": "Public Speaking",
+          "description": "Deliver a 3-5 minute prepared speech",
+          "milestoneAge": 12,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Prepare and deliver a 3-5 minute speech on a topic you've researched",
+            "Maintain eye contact and speak clearly throughout",
+            "Use notes or an outline rather than reading word-for-word"
+          ],
+          "prerequisites": ["phase3.language.oral_storytelling"],
+          "resources": ["Public speaking curriculum", "Toastmasters Kids", "Speech practice recordings"]
+        },
+        {
+          "id": "media_literacy",
+          "name": "Media Literacy",
+          "description": "Analyze bias in news; understand advertising techniques",
+          "milestoneAge": 12,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "How might this news story be biased? What clues do you see?",
+            "Identify 3 advertising techniques used in this commercial",
+            "Compare how two different sources report the same event"
+          ],
+          "prerequisites": ["nonfiction_analysis"],
+          "resources": ["Media literacy curriculum", "News literacy resources", "AllSides.com activities"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science",
+      "skills": [
+        {
+          "id": "chemistry_intro",
+          "name": "Introduction to Chemistry",
+          "description": "Elements, atoms, molecules, periodic table basics; chemical vs physical changes",
+          "milestoneAge": 11,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is an atom? What is a molecule?",
+            "Is dissolving sugar in water a physical or chemical change? Why?",
+            "Find hydrogen and oxygen on the periodic table. What are their symbols?"
+          ],
+          "prerequisites": ["phase3.science.life_science_cells"],
+          "resources": ["Chemistry books for kids", "Periodic table activities", "Kitchen chemistry experiments"]
+        },
+        {
+          "id": "physics_intro",
+          "name": "Introduction to Physics",
+          "description": "Force, motion, speed, acceleration; Newton's Laws of Motion",
+          "milestoneAge": 11,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is Newton's First Law? Give an example.",
+            "If a car is moving at 60 mph and stops in 10 seconds, what is its acceleration?",
+            "What is the difference between speed and velocity?"
+          ],
+          "prerequisites": ["phase3.science.simple_machines"],
+          "resources": ["Physics for kids books", "Force and motion experiments", "Bill Nye Physics"]
+        },
+        {
+          "id": "biology_cells",
+          "name": "Cell Biology",
+          "description": "Cell organelles, mitosis basics; plant vs animal cells",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Label the cell organelles on this diagram",
+            "What is the difference between a plant cell and an animal cell?",
+            "What does the mitochondria do?"
+          ],
+          "prerequisites": ["phase3.science.life_science_cells"],
+          "resources": ["Cell biology books", "Microscope lab", "Cell model project"]
+        },
+        {
+          "id": "genetics_intro",
+          "name": "Introduction to Genetics",
+          "description": "DNA basics; traits and heredity; dominant and recessive genes",
+          "milestoneAge": 12,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is DNA and where is it found?",
+            "What is a dominant vs recessive trait? Give an example.",
+            "Use a Punnett square to predict offspring traits"
+          ],
+          "prerequisites": ["biology_cells"],
+          "resources": ["Genetics books for kids", "Punnett square activities", "Heredity labs"]
+        },
+        {
+          "id": "earth_science",
+          "name": "Earth Science",
+          "description": "Plate tectonics; weathering/erosion; detailed water cycle",
+          "milestoneAge": 11,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Explain plate tectonics and how mountains form",
+            "What is the difference between weathering and erosion?",
+            "Label and explain all 6 steps of the water cycle"
+          ],
+          "prerequisites": ["phase3.science.earth_layers"],
+          "resources": ["Earth science textbooks", "National Geographic", "Plate tectonics models"]
+        },
+        {
+          "id": "astronomy",
+          "name": "Astronomy",
+          "description": "Stars, galaxies, universe scale; stellar lifecycle",
+          "milestoneAge": 12,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is the difference between a star and a planet?",
+            "Explain the lifecycle of a star from nebula to its end",
+            "What is the Milky Way? What type of galaxy is it?"
+          ],
+          "prerequisites": ["phase3.science.solar_system"],
+          "resources": ["Astronomy books", "Space.com", "Planetarium visits", "Telescope observation"]
+        }
+      ]
+    },
+    "social_studies": {
+      "name": "Social Studies",
+      "skills": [
+        {
+          "id": "world_history_ancient",
+          "name": "Ancient World History",
+          "description": "Study Mesopotamia, Egypt, Greece, Rome, China, and India",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Compare the achievements of Ancient Egypt and Ancient Greece",
+            "What is a city-state? Give an example from Ancient Greece.",
+            "Why is Mesopotamia called the 'Cradle of Civilization'?"
+          ],
+          "prerequisites": ["phase3.social_studies.us_history_timeline"],
+          "resources": ["Story of the World Vol. 1-2", "DK Ancient Civilizations", "History Channel documentaries"]
+        },
+        {
+          "id": "us_history_civil_war",
+          "name": "US Civil War History",
+          "description": "Study Civil War through Reconstruction; understand causes and effects",
+          "milestoneAge": 11,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "What were the 3 main causes of the Civil War?",
+            "What did the Emancipation Proclamation do?",
+            "What was Reconstruction? Was it successful? Why or why not?"
+          ],
+          "prerequisites": ["phase3.social_studies.us_history_timeline"],
+          "resources": ["Civil War history books", "Primary source documents", "Ken Burns Civil War documentary"]
+        },
+        {
+          "id": "world_geography",
+          "name": "World Geography",
+          "description": "Study climate zones, population patterns, and natural resources",
+          "milestoneAge": 11,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name and describe the 5 major climate zones",
+            "Why do most people live near rivers and coasts?",
+            "What natural resources does Brazil have? How do they affect its economy?"
+          ],
+          "prerequisites": ["phase3.social_studies.geography_regions"],
+          "resources": ["World geography texts", "National Geographic atlases", "Geography games"]
+        },
+        {
+          "id": "economics_intermediate",
+          "name": "Intermediate Economics",
+          "description": "Understand GDP, inflation, trade, and supply chains",
+          "milestoneAge": 12,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is GDP and what does it measure?",
+            "What is inflation? Give an example of how it affects everyday life.",
+            "Explain why countries trade with each other"
+          ],
+          "prerequisites": ["phase3.social_studies.economics_basic"],
+          "resources": ["Economics for kids books", "Practical Money Skills", "Current events discussions"]
+        },
+        {
+          "id": "civics_detailed",
+          "name": "Detailed Civics",
+          "description": "Know the Bill of Rights, Electoral College, and judicial review",
+          "milestoneAge": 12,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name 5 rights protected by the Bill of Rights",
+            "How does the Electoral College work?",
+            "What is judicial review? Name the case that established it."
+          ],
+          "prerequisites": ["phase3.social_studies.civics"],
+          "resources": ["iCivics.org", "We the People curriculum", "Constitution texts"]
+        }
+      ]
+    }
+  }
+}

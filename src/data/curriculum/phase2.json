@@ -1,0 +1,379 @@
+{
+  "id": "phase2",
+  "name": "Kindergarten+ Mastery",
+  "ageRange": "4-6",
+  "gradeEquivalent": "K-1st",
+  "description": "Kindergarten and early 1st grade level mastery for ages 4-6.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "addition_10",
+          "name": "Add Within 10 Fluently",
+          "description": "Add within 10 with automaticity",
+          "milestoneAge": 6,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Complete these addition facts within 10 (timed: 30 seconds for 10 problems)",
+            "What is 7 + 3? 4 + 6? 5 + 5?",
+            "Fill in the missing number: 3 + __ = 8"
+          ],
+          "prerequisites": ["phase1.math.addition_concept"],
+          "resources": ["Math fact flashcards", "Addition games", "Number bonds to 10"]
+        },
+        {
+          "id": "subtraction_10",
+          "name": "Subtract Within 10 Fluently",
+          "description": "Subtract within 10 with automaticity",
+          "milestoneAge": 6,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Complete these subtraction facts within 10",
+            "What is 9 - 4? 10 - 7? 6 - 3?",
+            "Fill in the missing number: 8 - __ = 5"
+          ],
+          "prerequisites": ["phase1.math.subtraction_concept"],
+          "resources": ["Subtraction flashcards", "Fact family activities", "Math games"]
+        },
+        {
+          "id": "addition_20",
+          "name": "Add Within 20",
+          "description": "Add numbers with sums up to 20",
+          "milestoneAge": 6,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "What is 8 + 7? 9 + 6? 11 + 8?",
+            "Solve these addition problems with sums to 20",
+            "Use a number line to add 9 + 8"
+          ],
+          "prerequisites": ["addition_10"],
+          "resources": ["Number line", "Ten frames", "Addition within 20 worksheets"]
+        },
+        {
+          "id": "place_value_tens",
+          "name": "Place Value: Tens and Ones",
+          "description": "Understand that the two digits of a two-digit number represent tens and ones",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "In the number 34, what does the 3 mean? What does the 4 mean?",
+            "Show 47 using tens rods and ones cubes",
+            "What number has 6 tens and 2 ones?"
+          ],
+          "prerequisites": ["phase1.math.count_to_100"],
+          "resources": ["Base-10 blocks", "Place value charts", "Tens and ones activities"]
+        },
+        {
+          "id": "number_line",
+          "name": "Number Line",
+          "description": "Use a number line to add and subtract within 20",
+          "milestoneAge": 6,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Use this number line to solve 7 + 5",
+            "Start at 14, jump back 6. Where do you land?",
+            "Show me how you'd use a number line to solve 8 + 9"
+          ],
+          "prerequisites": ["addition_20"],
+          "resources": ["Number line cards", "Open number line", "Number line games"]
+        },
+        {
+          "id": "word_problems_basic",
+          "name": "Basic Word Problems",
+          "description": "Solve simple one-step word problems using addition or subtraction",
+          "milestoneAge": 6,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Tom has 5 apples. He gets 3 more. How many does he have now?",
+            "Sara had 9 stickers. She gave away 4. How many are left?",
+            "Read this word problem and write a number sentence to solve it"
+          ],
+          "prerequisites": ["addition_20", "subtraction_10"],
+          "resources": ["Word problem worksheets", "Math story problems", "Real-life math scenarios"]
+        },
+        {
+          "id": "skip_count_2_5_10",
+          "name": "Skip Count by 2s, 5s, 10s",
+          "description": "Skip count by 2s to 20, 5s to 50, and 10s to 100",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Count by 2s to 20",
+            "Count by 5s to 50",
+            "Count by 10s to 100"
+          ],
+          "prerequisites": ["phase1.math.count_by_10s"],
+          "resources": ["Hundred chart", "Skip counting songs", "Number patterns"]
+        },
+        {
+          "id": "fractions_half_quarter",
+          "name": "Fractions: Half and Quarter",
+          "description": "Understand 1/2 and 1/4 of shapes and sets of objects",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Divide this circle in half. Shade one half.",
+            "I have 8 apples. How many is half?",
+            "Show me 1/4 of this square"
+          ],
+          "prerequisites": [],
+          "resources": ["Fraction manipulatives", "Paper folding activities", "Fraction books"]
+        },
+        {
+          "id": "telling_time_hour",
+          "name": "Tell Time to Hour/Half Hour",
+          "description": "Tell time to the hour and half hour on an analog clock",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What time does this clock show? (show various hour and half-hour times)",
+            "Set the clock to 3:00",
+            "Set the clock to 7:30"
+          ],
+          "prerequisites": ["phase1.math.time_basic"],
+          "resources": ["Geared practice clock", "Telling time worksheets", "Time books"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "phonics_blends",
+          "name": "Consonant Blends",
+          "description": "Read words with consonant blends (bl, cr, st, tr, fl, gr, etc.)",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read these blend words: blue, crab, stop, trip, flat, grab",
+            "What blend do you hear at the beginning of 'snail'?",
+            "Read this passage containing blend words"
+          ],
+          "prerequisites": ["phase1.language.phonics_cvc"],
+          "resources": ["Phonics blend readers", "Word sorts", "Starfall.com advanced phonics"]
+        },
+        {
+          "id": "phonics_digraphs",
+          "name": "Digraphs",
+          "description": "Read words with ch, sh, th, and wh digraphs",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read these digraph words: chip, shop, this, when",
+            "What two letters make the /sh/ sound?",
+            "Find words with the 'th' sound in this passage"
+          ],
+          "prerequisites": ["phase1.language.phonics_cvc"],
+          "resources": ["Digraph word cards", "Phonics workbooks", "Decodable readers"]
+        },
+        {
+          "id": "phonics_long_vowels",
+          "name": "Long Vowels (Silent-E)",
+          "description": "Read silent-e long vowel patterns (cake, bike, rope, cute)",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read these magic-e words: cake, bike, rope, cute, Pete",
+            "What does the silent e do to the vowel in 'made'?",
+            "Change 'cap' to 'cape' — what happened to the vowel sound?"
+          ],
+          "prerequisites": ["phonics_blends"],
+          "resources": ["Long vowel readers", "Magic e activities", "Word ladders"]
+        },
+        {
+          "id": "sight_words_150",
+          "name": "150 Sight Words",
+          "description": "Read 150 Dolch sight words automatically",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read through these sight word cards (Dolch pre-primer through 1st grade)",
+            "How quickly can you read these 20 sight words?",
+            "Find all the sight words on this page"
+          ],
+          "prerequisites": ["phase1.language.sight_words_50"],
+          "resources": ["Dolch word lists 1-3", "Sight word games", "Reading practice with leveled texts"]
+        },
+        {
+          "id": "reading_level_2",
+          "name": "Read Level 2 Books",
+          "description": "Read Level 2 readers with comprehension",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read this Level 2 book aloud",
+            "Tell me what happened in the story",
+            "Answer comprehension questions about what was just read"
+          ],
+          "prerequisites": ["phonics_long_vowels", "sight_words_150"],
+          "resources": ["I Can Read Level 2", "Step Into Reading Level 2", "Frog and Toad books"]
+        },
+        {
+          "id": "writing_sentences",
+          "name": "Write Complete Sentences",
+          "description": "Write 3-5 complete sentences with capital letter and period",
+          "milestoneAge": 6,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write 3 sentences about your favorite animal",
+            "Does each sentence start with a capital letter and end with a period?",
+            "Write a sentence about what you did today"
+          ],
+          "prerequisites": ["phase1.language.write_letters"],
+          "resources": ["Writing journals", "Sentence frames", "Edit and revise activities"]
+        },
+        {
+          "id": "phonics_vowel_teams",
+          "name": "Vowel Teams",
+          "description": "Read words with ai, ea, oa, ee vowel team patterns",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read these vowel team words: rain, beach, boat, feet",
+            "What two vowels go together to make the long /a/ sound in 'rain'?",
+            "Sort these words by their vowel team: rain, beat, road, seed"
+          ],
+          "prerequisites": ["phonics_long_vowels"],
+          "resources": ["Vowel team readers", "Word sorts by vowel pattern", "Phonics games"]
+        },
+        {
+          "id": "reading_comprehension",
+          "name": "Reading Comprehension",
+          "description": "Answer who/what/where/when/why questions about a passage",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Who is the main character in this story?",
+            "Where does this story take place?",
+            "Why did the character feel sad?"
+          ],
+          "prerequisites": ["reading_level_2"],
+          "resources": ["Comprehension question cards", "Story maps", "Graphic organizers"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science",
+      "skills": [
+        {
+          "id": "matter_states",
+          "name": "States of Matter",
+          "description": "Identify and give examples of solid, liquid, and gas",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Is water a solid, liquid, or gas? What about ice? Steam?",
+            "Name two examples of solids, two liquids, two gases",
+            "What happens to ice when you heat it?"
+          ],
+          "prerequisites": [],
+          "resources": ["States of matter experiments", "Matter books", "Ice/water/steam demos"]
+        },
+        {
+          "id": "earth_sun_moon",
+          "name": "Earth, Sun, and Moon",
+          "description": "Understand Earth orbits Sun; Moon orbits Earth; day and night",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Why do we have day and night?",
+            "What does the Earth orbit? What does the Moon orbit?",
+            "How long does it take Earth to go around the Sun?"
+          ],
+          "prerequisites": [],
+          "resources": ["Earth/moon/sun model", "Bill Nye videos", "Planet books"]
+        },
+        {
+          "id": "weather_measurement",
+          "name": "Weather Measurement",
+          "description": "Understand temperature, rain gauge, and wind direction concepts",
+          "milestoneAge": 6,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "What does a thermometer measure?",
+            "How do we measure rainfall?",
+            "What tool tells us which direction the wind is blowing?"
+          ],
+          "prerequisites": ["phase0.science.weather_types"],
+          "resources": ["Backyard weather station", "Weather journal", "Weather measurement books"]
+        },
+        {
+          "id": "ecosystems_basic",
+          "name": "Basic Food Chains",
+          "description": "Understand basic food chains: sun → plant → herbivore → carnivore",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Put this food chain in order: fox, grass, rabbit",
+            "What do plants need to make their food?",
+            "What is a herbivore? A carnivore? An omnivore?"
+          ],
+          "prerequisites": [],
+          "resources": ["Food chain books", "Ecosystem games", "Nature walk observations"]
+        }
+      ]
+    },
+    "social_studies": {
+      "name": "Social Studies",
+      "skills": [
+        {
+          "id": "us_map",
+          "name": "US on World Map",
+          "description": "Identify US on world map; find home state",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Point to the United States on this world map",
+            "Find our state on this map of the United States",
+            "What country do we live in? What continent?"
+          ],
+          "prerequisites": ["phase1.social_studies.map_basic"],
+          "resources": ["World map puzzle", "US map activities", "Globe exploration"]
+        },
+        {
+          "id": "world_continents",
+          "name": "Continents and Oceans",
+          "description": "Name all 7 continents and 5 oceans",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name all 7 continents",
+            "Name all 5 oceans",
+            "Point to Africa/Asia/South America on this map"
+          ],
+          "prerequisites": [],
+          "resources": ["World map", "Continent song", "Globe", "Geography books"]
+        },
+        {
+          "id": "history_timeline",
+          "name": "History Timeline",
+          "description": "Understand past/present/future; create and read a simple historical timeline",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Put these events in order: dinosaurs, you being born, grandparents born",
+            "What is 'history'? Why do we study it?",
+            "What does 'long ago' mean?"
+          ],
+          "prerequisites": [],
+          "resources": ["Personal timeline activity", "History picture books", "Timeline crafts"]
+        },
+        {
+          "id": "government_basic",
+          "name": "Basic Government",
+          "description": "Know the President, mayor, and understand the concept of rules/laws",
+          "milestoneAge": 6,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Who is the president of the United States?",
+            "What is a law? Why do we have laws?",
+            "Who is the leader of our city/town?"
+          ],
+          "prerequisites": [],
+          "resources": ["Government books for kids", "Visit city hall", "Current events discussions"]
+        }
+      ]
+    }
+  }
+}

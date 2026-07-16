@@ -1,0 +1,267 @@
+{
+  "id": "phase5",
+  "name": "7th-9th Grade Equivalent",
+  "ageRange": "12-14",
+  "gradeEquivalent": "7th-9th",
+  "description": "Middle school through early high school curriculum for ages 12-14.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "algebra_1",
+          "name": "Algebra 1",
+          "description": "Variables, equations, inequalities, functions, linear equations, and slope",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve the system of equations: y = 2x + 3 and y = -x + 9",
+            "Graph the linear equation y = 3x - 2",
+            "Solve the inequality: 2x + 5 > 11"
+          ],
+          "prerequisites": ["phase4.math.pre_algebra_expressions"],
+          "resources": ["Art of Problem Solving Algebra", "Khan Academy Algebra 1", "Algebra textbooks"]
+        },
+        {
+          "id": "geometry",
+          "name": "Geometry",
+          "description": "Formal proofs intro, triangles, congruence, similarity, Pythagorean theorem, circles",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Prove that the angles in a triangle sum to 180°",
+            "A right triangle has legs of 6 and 8. What is the hypotenuse?",
+            "Find the area and circumference of a circle with radius 5cm"
+          ],
+          "prerequisites": ["phase4.math.geometry_area_volume"],
+          "resources": ["Geometry textbooks", "Khan Academy Geometry", "Compass and straightedge constructions"]
+        },
+        {
+          "id": "statistics_probability",
+          "name": "Statistics and Probability",
+          "description": "Probability theory; statistical inference; normal distribution",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "If you flip a coin 3 times, what is the probability of getting 3 heads?",
+            "Explain what a normal distribution means",
+            "Calculate the probability of drawing an ace from a standard deck"
+          ],
+          "prerequisites": ["phase4.math.statistics"],
+          "resources": ["Probability and statistics books", "Khan Academy statistics", "Real data projects"]
+        },
+        {
+          "id": "financial_math",
+          "name": "Financial Mathematics",
+          "description": "Compound interest, loans, budgeting, taxes, and investing basics",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Calculate compound interest: $1000 at 5% for 3 years",
+            "Create a monthly budget for a household earning $3,000/month",
+            "Explain the difference between a Roth IRA and a traditional IRA"
+          ],
+          "prerequisites": ["phase4.math.percentages"],
+          "resources": ["Financial literacy curriculum", "Khan Academy personal finance", "Practical money skills"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "literary_analysis_advanced",
+          "name": "Advanced Literary Analysis",
+          "description": "Analyze multiple texts; compare author's craft; identify literary devices",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Compare the use of symbolism in two works we've read this year",
+            "How does the author use irony in this chapter?",
+            "Identify and explain 5 literary devices used in this poem"
+          ],
+          "prerequisites": ["phase4.language.literature_analysis"],
+          "resources": ["Literature anthologies", "Novel studies with literary analysis", "AP prep materials"]
+        },
+        {
+          "id": "argumentative_essay",
+          "name": "Argumentative Essay",
+          "description": "Write thesis-driven essays with counterargument and rebuttal",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a 5-paragraph argumentative essay on a current issue",
+            "Does your essay acknowledge and refute the counterargument?",
+            "Identify the thesis, main arguments, and counterargument in this essay"
+          ],
+          "prerequisites": ["phase4.language.persuasive_writing"],
+          "resources": ["Writing curriculum", "Argument essay models", "Debate preparation"]
+        },
+        {
+          "id": "research_advanced",
+          "name": "Advanced Research",
+          "description": "Use primary vs secondary sources; create annotated bibliography",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "What is the difference between a primary and secondary source?",
+            "Create an annotated bibliography entry for this source",
+            "Write a 5-page research paper with proper MLA citations"
+          ],
+          "prerequisites": ["phase4.language.research_paper"],
+          "resources": ["Research paper curriculum", "Purdue OWL website", "Library database access"]
+        },
+        {
+          "id": "grammar_mastery",
+          "name": "Grammar Mastery",
+          "description": "Master parallel structure, modifier placement, tone, and style",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Fix the parallel structure error in this sentence",
+            "Identify and correct the misplaced modifier",
+            "Rewrite this paragraph to improve its tone and style"
+          ],
+          "prerequisites": ["phase4.language.grammar_advanced"],
+          "resources": ["Grammar workbooks", "The Elements of Style (Strunk & White)", "Daily grammar practice"]
+        },
+        {
+          "id": "debate",
+          "name": "Debate",
+          "description": "Formal debate structure; understand and identify logical fallacies",
+          "milestoneAge": 14,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Participate in a formal debate using opening statement, rebuttals, and closing",
+            "Identify 3 logical fallacies in this argument",
+            "Research and argue both sides of this issue"
+          ],
+          "prerequisites": ["phase4.language.public_speaking", "argumentative_essay"],
+          "resources": ["Debate curriculum", "Logic and rhetoric resources", "Competitive debate formats"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science",
+      "skills": [
+        {
+          "id": "biology_full",
+          "name": "Biology",
+          "description": "Cell biology, genetics, evolution, ecology, and human biology in depth",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Explain the process of mitosis in 5 steps",
+            "How does natural selection lead to evolution? Give an example.",
+            "Describe how the immune system responds to a bacterial infection"
+          ],
+          "prerequisites": ["phase4.science.biology_cells", "phase4.science.genetics_intro"],
+          "resources": ["Biology textbooks (CK-12, OpenStax)", "Khan Academy biology", "NOVA biology documentaries"]
+        },
+        {
+          "id": "chemistry_full",
+          "name": "Chemistry",
+          "description": "Periodic table, bonding, reactions, stoichiometry basics, acids/bases",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Balance this chemical equation: H2 + O2 → H2O",
+            "What is the difference between ionic and covalent bonding?",
+            "Calculate the pH of a solution and identify it as acidic, basic, or neutral"
+          ],
+          "prerequisites": ["phase4.science.chemistry_intro"],
+          "resources": ["Chemistry textbooks", "Khan Academy chemistry", "Lab experiments"]
+        },
+        {
+          "id": "physics_full",
+          "name": "Physics",
+          "description": "Kinematics, dynamics, energy, waves, electricity, and magnetism",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Calculate the velocity of an object that travels 120m in 8 seconds",
+            "Explain the law of conservation of energy with an example",
+            "What is the relationship between frequency, wavelength, and wave speed?"
+          ],
+          "prerequisites": ["phase4.science.physics_intro"],
+          "resources": ["Physics textbooks", "Khan Academy physics", "Physics lab experiments"]
+        }
+      ]
+    },
+    "humanities": {
+      "name": "Social Studies & Humanities",
+      "skills": [
+        {
+          "id": "world_history_modern",
+          "name": "Modern World History",
+          "description": "Study history from the Renaissance through World War II",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "How did the Renaissance change European thinking about art, science, and humanity?",
+            "What were the main causes of World War I?",
+            "Explain how the Treaty of Versailles contributed to World War II"
+          ],
+          "prerequisites": ["phase4.social_studies.world_history_ancient"],
+          "resources": ["Story of the World Vol. 3-4", "World history textbooks", "History documentaries"]
+        },
+        {
+          "id": "us_history_modern",
+          "name": "Modern US History",
+          "description": "Study US history from World War I through the present",
+          "milestoneAge": 14,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "How did the Great Depression start and what ended it?",
+            "What was the Civil Rights Movement and what did it achieve?",
+            "Explain the significance of the Cold War for American foreign policy"
+          ],
+          "prerequisites": ["phase4.social_studies.us_history_civil_war"],
+          "resources": ["US history textbooks", "Howard Zinn for young adults", "Ken Burns documentaries"]
+        },
+        {
+          "id": "economics_full",
+          "name": "Economics",
+          "description": "Study micro and macroeconomics fundamentals",
+          "milestoneAge": 14,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Explain supply and demand with a graph",
+            "What is monetary policy? What does the Federal Reserve do?",
+            "What is the difference between microeconomics and macroeconomics?"
+          ],
+          "prerequisites": ["phase4.social_studies.economics_intermediate"],
+          "resources": ["Economics textbooks", "Khan Academy economics", "Planet Money podcast"]
+        },
+        {
+          "id": "philosophy_ethics",
+          "name": "Philosophy and Ethics",
+          "description": "Study logic, ethics frameworks, and philosophical traditions",
+          "milestoneAge": 14,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is the categorical imperative? Give an example of applying it.",
+            "Compare utilitarianism and deontological ethics",
+            "Identify the logical fallacy in this argument"
+          ],
+          "prerequisites": ["debate"],
+          "resources": ["Philosophy for teens books", "Peter Kreeft philosophy texts", "Socratic discussions"]
+        },
+        {
+          "id": "geography_advanced",
+          "name": "Advanced Geography",
+          "description": "Study geopolitics, demographic trends, and environmental issues",
+          "milestoneAge": 14,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is geopolitics? How does geography affect international relations?",
+            "What are the demographic trends in Japan? What problems might they cause?",
+            "Explain climate change and its global geographic impacts"
+          ],
+          "prerequisites": ["phase4.social_studies.world_geography"],
+          "resources": ["Geopolitics books", "National Geographic", "Current events analysis"]
+        }
+      ]
+    }
+  }
+}

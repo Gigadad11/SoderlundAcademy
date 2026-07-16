@@ -1,0 +1,477 @@
+{
+  "id": "phase3",
+  "name": "1st-3rd Grade Equivalent",
+  "ageRange": "6-9",
+  "gradeEquivalent": "1st-3rd",
+  "description": "1st through 3rd grade level curriculum for ages 6-9, building core academic skills.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "addition_100",
+          "name": "Add 2-Digit Numbers with Regrouping",
+          "description": "Add two-digit numbers with regrouping (carrying)",
+          "milestoneAge": 7,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve: 47 + 35 = ?",
+            "Solve: 68 + 54 = ?",
+            "Complete a set of 10 two-digit addition problems with regrouping"
+          ],
+          "prerequisites": ["phase2.math.place_value_tens"],
+          "resources": ["Base-10 blocks", "Standard algorithm practice", "Place value mats"]
+        },
+        {
+          "id": "subtraction_100",
+          "name": "Subtract 2-Digit Numbers with Regrouping",
+          "description": "Subtract two-digit numbers with regrouping (borrowing)",
+          "milestoneAge": 7,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve: 73 - 28 = ?",
+            "Solve: 90 - 47 = ?",
+            "Complete a set of 10 two-digit subtraction problems with regrouping"
+          ],
+          "prerequisites": ["addition_100"],
+          "resources": ["Base-10 blocks", "Subtraction algorithm practice", "Number lines"]
+        },
+        {
+          "id": "multiplication_intro",
+          "name": "Multiplication Introduction",
+          "description": "Understand multiplication as repeated addition",
+          "milestoneAge": 7,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "3 × 4 means 4 added 3 times. What is 3 × 4?",
+            "Draw an array to show 2 × 5",
+            "Write a multiplication equation for: 3 + 3 + 3 + 3"
+          ],
+          "prerequisites": ["phase2.math.addition_20"],
+          "resources": ["Array cards", "Multiplication as groups of", "Picture books on multiplication"]
+        },
+        {
+          "id": "multiplication_facts",
+          "name": "Multiplication Facts 0-10",
+          "description": "Memorize all multiplication facts from 0×0 through 10×10",
+          "milestoneAge": 9,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Timed test: complete 50 multiplication facts in 3 minutes",
+            "What is 7 × 8? 6 × 9? 4 × 7?",
+            "Recite the 6 times table from 0×6 to 10×6"
+          ],
+          "prerequisites": ["multiplication_intro"],
+          "resources": ["Times table flashcards", "Multiplication songs", "Xtramath.org", "Math fact practice apps"]
+        },
+        {
+          "id": "division_intro",
+          "name": "Division Introduction",
+          "description": "Understand division as equal sharing; know fact families",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Share 12 cookies equally among 4 people. How many each?",
+            "Write the fact family for 3 × 4 = 12",
+            "What is 20 ÷ 4?"
+          ],
+          "prerequisites": ["multiplication_facts"],
+          "resources": ["Division as fair sharing activities", "Fact family cards", "Division stories"]
+        },
+        {
+          "id": "place_value_1000",
+          "name": "Place Value to 1,000",
+          "description": "Understand hundreds, tens, and ones; read and write numbers to 1,000",
+          "milestoneAge": 8,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "What does the 4 in 472 represent?",
+            "Write 6 hundreds, 3 tens, 8 ones as a number",
+            "Put these numbers in order from least to greatest: 847, 478, 784"
+          ],
+          "prerequisites": ["phase2.math.place_value_tens"],
+          "resources": ["Base-10 blocks to thousands", "Place value charts", "Number puzzles"]
+        },
+        {
+          "id": "fractions_basic",
+          "name": "Basic Fractions",
+          "description": "Compare fractions; identify equivalent fractions",
+          "milestoneAge": 9,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Which is larger: 1/2 or 1/4? How do you know?",
+            "Find a fraction equivalent to 1/2",
+            "Order these fractions from smallest to largest: 3/4, 1/4, 2/4"
+          ],
+          "prerequisites": ["phase2.math.fractions_half_quarter"],
+          "resources": ["Fraction bars", "Fraction circles", "Fraction comparison worksheets"]
+        },
+        {
+          "id": "measurement_us",
+          "name": "US Standard Measurement",
+          "description": "Measure with rulers (inches/feet); weight (oz/lbs); volume (cups/gallons)",
+          "milestoneAge": 8,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Measure this pencil in inches to the nearest half-inch",
+            "How many cups are in a quart?",
+            "Which is heavier: 1 pound or 12 ounces?"
+          ],
+          "prerequisites": ["phase1.math.measurement_basic"],
+          "resources": ["Rulers", "Measuring cups", "Postage scale", "Measurement activity books"]
+        },
+        {
+          "id": "geometry_perimeter",
+          "name": "Perimeter",
+          "description": "Calculate perimeter of polygons",
+          "milestoneAge": 9,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "What is the perimeter of a rectangle that is 5 cm wide and 8 cm long?",
+            "Find the perimeter of this triangle with sides 3, 4, and 5 inches",
+            "If a square has a perimeter of 20 feet, how long is each side?"
+          ],
+          "prerequisites": ["place_value_1000"],
+          "resources": ["Geometry worksheets", "Ruler and grid paper activities", "Perimeter games"]
+        },
+        {
+          "id": "data_graphs",
+          "name": "Data and Graphs",
+          "description": "Read and create bar graphs, picture graphs, and line plots",
+          "milestoneAge": 8,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Look at this bar graph. Which category has the most? The least?",
+            "Create a bar graph showing this data: [provide simple data set]",
+            "How many more students chose pizza than tacos?"
+          ],
+          "prerequisites": [],
+          "resources": ["Graph paper", "Data collection activities", "Graphing worksheets"]
+        },
+        {
+          "id": "time_minutes",
+          "name": "Tell Time to the Minute",
+          "description": "Tell time to the nearest minute; calculate elapsed time",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What time does this clock show? (analog clock showing various times)",
+            "If it's 2:15 now, what time will it be in 35 minutes?",
+            "A movie starts at 3:30 and ends at 5:15. How long is the movie?"
+          ],
+          "prerequisites": ["phase2.math.telling_time_hour"],
+          "resources": ["Geared clock", "Elapsed time worksheets", "Daily schedule activities"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "chapter_books",
+          "name": "Read Chapter Books",
+          "description": "Read chapter books independently at Magic Tree House level",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read a chapter from this book aloud. Assess fluency and accuracy.",
+            "Summarize the chapter you just read",
+            "What is the main conflict in this book?"
+          ],
+          "prerequisites": ["phase2.language.reading_level_2"],
+          "resources": ["Magic Tree House series", "Junie B. Jones", "Boxcar Children", "My Father's Dragon"]
+        },
+        {
+          "id": "reading_comprehension_deep",
+          "name": "Deep Reading Comprehension",
+          "description": "Identify main idea, supporting details, and author's purpose",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is the main idea of this passage?",
+            "Give 3 supporting details from the text",
+            "Why do you think the author wrote this? What was their purpose?"
+          ],
+          "prerequisites": ["phase2.language.reading_comprehension"],
+          "resources": ["Reading comprehension workbooks", "Non-fiction passages", "Discussion guides"]
+        },
+        {
+          "id": "vocabulary_context",
+          "name": "Vocabulary in Context",
+          "description": "Use context clues for unknown words; understand prefixes and suffixes",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Use the sentence to figure out what 'luminous' means",
+            "What does 'un-' mean in the word 'unhappy'?",
+            "What does the suffix '-ful' mean in 'helpful'?"
+          ],
+          "prerequisites": ["chapter_books"],
+          "resources": ["Vocabulary workbooks", "Context clue activities", "Prefix/suffix charts"]
+        },
+        {
+          "id": "writing_paragraphs",
+          "name": "Write Multi-Paragraph Essays",
+          "description": "Write essays with topic sentence, supporting details, and conclusion",
+          "milestoneAge": 9,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a 3-paragraph essay about your favorite animal",
+            "Does your essay have a clear topic sentence, details, and conclusion?",
+            "Write an informational paragraph about [topic] using at least 3 facts"
+          ],
+          "prerequisites": ["phase2.language.writing_sentences"],
+          "resources": ["Writing curriculum (IEW, Writing With Ease)", "Paragraph hamburger model", "Writing journals"]
+        },
+        {
+          "id": "grammar_basic",
+          "name": "Basic Grammar",
+          "description": "Identify nouns, verbs, adjectives, adverbs, and pronouns",
+          "milestoneAge": 8,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Underline all the nouns in this sentence",
+            "Replace the underlined noun with a pronoun",
+            "Add an adjective to describe this noun: dog"
+          ],
+          "prerequisites": [],
+          "resources": ["Grammar workbooks", "Mad Libs for parts of speech", "Grammar games"]
+        },
+        {
+          "id": "punctuation",
+          "name": "Punctuation",
+          "description": "Use commas, apostrophes, and quotation marks correctly",
+          "milestoneAge": 8,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Add punctuation to this sentence: Mary said I love reading",
+            "Where does the apostrophe go in: the dogs bone",
+            "Use a comma correctly in a list of 4 items"
+          ],
+          "prerequisites": ["grammar_basic"],
+          "resources": ["Punctuation workbooks", "Edit-the-sentence activities", "Grammar games"]
+        },
+        {
+          "id": "research_skills",
+          "name": "Research Skills",
+          "description": "Use books and websites to research a topic; take notes",
+          "milestoneAge": 9,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Use 2 sources to find 5 facts about elephants and write them in your own words",
+            "What is the difference between a reliable and unreliable source?",
+            "Take notes from this nonfiction book chapter without copying word-for-word"
+          ],
+          "prerequisites": ["reading_comprehension_deep"],
+          "resources": ["Research project guides", "Non-fiction books", "Kid-safe websites like DKfindout.com"]
+        },
+        {
+          "id": "poetry",
+          "name": "Poetry",
+          "description": "Read and write basic poetry forms: haiku, couplets, acrostic",
+          "milestoneAge": 8,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a haiku about the seasons (5-7-5 syllables)",
+            "Write an acrostic poem using your name",
+            "Write a couplet — two rhyming lines"
+          ],
+          "prerequisites": ["writing_paragraphs"],
+          "resources": ["Poetry books for kids", "Shel Silverstein", "Poetry writing guides"]
+        },
+        {
+          "id": "spelling",
+          "name": "Spelling Grade 2-3",
+          "description": "Spell grade 2-3 level words; understand spelling patterns",
+          "milestoneAge": 9,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Spelling test: dictate 20 grade 2-3 level words",
+            "What's the rule for adding -ed to a CVC word like 'hop'?",
+            "Sort these words by their spelling pattern"
+          ],
+          "prerequisites": ["phase2.language.phonics_vowel_teams"],
+          "resources": ["All About Spelling", "Spelling You See", "Spelling workbooks", "Word study sorts"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science",
+      "skills": [
+        {
+          "id": "life_science_cells",
+          "name": "Cells as Building Blocks",
+          "description": "Understand that cells are the basic building blocks of life",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What are cells?",
+            "Are plants and animals made of cells?",
+            "Why are cells important?"
+          ],
+          "prerequisites": [],
+          "resources": ["Cell introduction books", "Microscope observation", "Cell diagram activities"]
+        },
+        {
+          "id": "ecosystems_detailed",
+          "name": "Ecosystems and Food Webs",
+          "description": "Understand food webs, producers, consumers, and decomposers",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is the difference between a food chain and a food web?",
+            "What is a producer? A consumer? A decomposer? Give examples.",
+            "What would happen if all the wolves in this ecosystem disappeared?"
+          ],
+          "prerequisites": ["phase2.science.ecosystems_basic"],
+          "resources": ["Ecosystem books", "Food web activities", "Nature documentaries"]
+        },
+        {
+          "id": "human_body_systems",
+          "name": "Human Body Systems",
+          "description": "Understand basic function of digestive, circulatory, and skeletal systems",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is the job of the digestive system?",
+            "What does the heart do in the circulatory system?",
+            "Name 5 bones in the skeletal system and their function"
+          ],
+          "prerequisites": ["phase0.science.body_parts"],
+          "resources": ["Body systems books", "Human body models", "Bill Nye Body Systems"]
+        },
+        {
+          "id": "earth_layers",
+          "name": "Earth's Layers",
+          "description": "Know the crust, mantle, and core; understand types of rocks",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name the 3 main layers of Earth",
+            "What are the 3 types of rocks? Give an example of each.",
+            "How is an igneous rock formed?"
+          ],
+          "prerequisites": [],
+          "resources": ["Earth science books", "Rock collection", "Planet Earth diagrams"]
+        },
+        {
+          "id": "solar_system",
+          "name": "Solar System",
+          "description": "Name the planets; understand gravity; explain phases of the moon",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name the 8 planets in order from the Sun",
+            "What is gravity? Why do we stay on the Earth?",
+            "Draw and label the phases of the moon"
+          ],
+          "prerequisites": ["phase2.science.earth_sun_moon"],
+          "resources": ["Solar system model", "NASA Kids website", "Planets books"]
+        },
+        {
+          "id": "scientific_method_full",
+          "name": "Full Scientific Method",
+          "description": "Conduct experiments using full scientific method including variables and fair tests",
+          "milestoneAge": 9,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Design an experiment to test which paper towel brand is most absorbent",
+            "What is the independent variable in your experiment?",
+            "Write a conclusion based on your results"
+          ],
+          "prerequisites": ["phase1.science.scientific_method_basic"],
+          "resources": ["Science fair guides", "Experiment kits", "STEM activity books"]
+        },
+        {
+          "id": "simple_machines",
+          "name": "Simple Machines",
+          "description": "Identify and explain lever, pulley, wheel, inclined plane, wedge, and screw",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name all 6 simple machines",
+            "Give a real-world example of a lever",
+            "How does an inclined plane make work easier?"
+          ],
+          "prerequisites": [],
+          "resources": ["Simple machines kit", "Simple machines books", "Rube Goldberg activities"]
+        }
+      ]
+    },
+    "social_studies": {
+      "name": "Social Studies",
+      "skills": [
+        {
+          "id": "us_history_timeline",
+          "name": "US History: Native Americans to Revolution",
+          "description": "Know US history from Native Americans through the American Revolution",
+          "milestoneAge": 9,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Who were the first people to live in America?",
+            "Why did the colonists want independence from Britain?",
+            "Put these events in order: Revolution, Colonization, Native American settlements"
+          ],
+          "prerequisites": ["phase2.social_studies.history_timeline"],
+          "resources": ["Story of the World Vol. 3", "American history books for kids", "Historical documentaries"]
+        },
+        {
+          "id": "geography_regions",
+          "name": "US Geographic Regions",
+          "description": "Know the major US geographic regions and their characteristics",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name 4 major geographic regions of the United States",
+            "What is the geography of the Great Plains region like?",
+            "Which US region is known for its forests and rainfall?"
+          ],
+          "prerequisites": ["phase2.social_studies.us_map"],
+          "resources": ["US regions books", "Maps and atlases", "National Geographic Kids"]
+        },
+        {
+          "id": "economics_basic",
+          "name": "Basic Economics",
+          "description": "Understand supply and demand, goods and services, and budgeting",
+          "milestoneAge": 8,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is the difference between a good and a service?",
+            "If everyone wants a toy and there aren't many, what happens to the price?",
+            "Create a simple budget with $20 of allowance"
+          ],
+          "prerequisites": ["phase1.math.money_coins"],
+          "resources": ["Kids economics books", "Store role-play", "Lemonade stand project"]
+        },
+        {
+          "id": "civics",
+          "name": "Civics: Three Branches",
+          "description": "Know the three branches of government and Constitution basics",
+          "milestoneAge": 9,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name the 3 branches of government and their jobs",
+            "What is the Constitution?",
+            "What is Congress? Who is in it?"
+          ],
+          "prerequisites": ["phase2.social_studies.government_basic"],
+          "resources": ["We the Kids book", "Government websites for students", "Schoolhouse Rock"]
+        },
+        {
+          "id": "world_cultures",
+          "name": "World Cultures",
+          "description": "Compare customs and traditions across 5+ world cultures",
+          "milestoneAge": 9,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Tell me about one cultural tradition from Japan",
+            "How are celebrations in India different from celebrations in the US?",
+            "Research a country and present 5 interesting cultural facts"
+          ],
+          "prerequisites": ["phase2.social_studies.world_continents"],
+          "resources": ["Children Around the World books", "Cultural cooking projects", "Virtual museum tours"]
+        }
+      ]
+    }
+  }
+}

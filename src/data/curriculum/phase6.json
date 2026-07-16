@@ -1,0 +1,314 @@
+{
+  "id": "phase6",
+  "name": "10th-11th Grade Equivalent",
+  "ageRange": "14-16",
+  "gradeEquivalent": "10th-11th",
+  "description": "Advanced high school curriculum for ages 14-16, covering AP-level subjects and college preparation.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "algebra_2",
+          "name": "Algebra 2",
+          "description": "Systems of equations, polynomials, quadratics, radicals, and complex numbers",
+          "milestoneAge": 15,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve the quadratic: x² - 5x + 6 = 0 using the quadratic formula",
+            "Factor completely: 2x³ - 8x",
+            "Simplify: √(-16)"
+          ],
+          "prerequisites": ["phase5.math.algebra_1"],
+          "resources": ["Art of Problem Solving", "Khan Academy Algebra 2", "Algebra 2 textbooks"]
+        },
+        {
+          "id": "precalculus",
+          "name": "Precalculus",
+          "description": "Functions, trigonometry, vectors, and limits introduction",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Find sin(60°) and cos(45°) without a calculator",
+            "If f(x) = 2x + 3 and g(x) = x², find f(g(2))",
+            "Evaluate the limit as x approaches 3 of (x² - 9)/(x - 3)"
+          ],
+          "prerequisites": ["algebra_2", "phase5.math.geometry"],
+          "resources": ["Precalculus textbooks", "Khan Academy", "Art of Problem Solving"]
+        },
+        {
+          "id": "statistics_ap",
+          "name": "AP Statistics",
+          "description": "AP Statistics level: experiments, inference, and regression",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Conduct a two-sample t-test for this data set",
+            "Explain what a p-value means in plain terms",
+            "Calculate the least-squares regression line for this data"
+          ],
+          "prerequisites": ["phase5.math.statistics_probability"],
+          "resources": ["AP Statistics prep books (Barron's, Princeton Review)", "Khan Academy AP Stats", "TI-84 calculator"]
+        },
+        {
+          "id": "sat_math_prep",
+          "name": "SAT/ACT Math Preparation",
+          "description": "Master SAT/ACT math section content and strategies",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Complete this practice SAT math section under timed conditions",
+            "Score at least 680 on an official SAT math practice test",
+            "Solve this no-calculator SAT problem: [complex algebra problem]"
+          ],
+          "prerequisites": ["precalculus"],
+          "resources": ["Khan Academy SAT prep (official)", "College Board practice tests", "SAT prep books"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "ap_literature",
+          "name": "AP English Literature",
+          "description": "AP English Literature level analysis of prose, poetry, and drama",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a timed analytical essay on this passage in 40 minutes",
+            "Analyze how the author's use of syntax and diction contribute to tone",
+            "Compare the treatment of a theme across two works from different periods"
+          ],
+          "prerequisites": ["phase5.language.literary_analysis_advanced"],
+          "resources": ["AP Literature prep books", "Classic literature reading list", "AP Classroom"]
+        },
+        {
+          "id": "sat_verbal_prep",
+          "name": "SAT/ACT Verbal Preparation",
+          "description": "Master SAT/ACT verbal section: reading, writing, and language",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Complete this practice SAT reading section under timed conditions",
+            "Identify the best evidence for the conclusion in this passage",
+            "Score at least 650 on an official SAT evidence-based reading and writing section"
+          ],
+          "prerequisites": ["ap_literature"],
+          "resources": ["Khan Academy SAT prep", "College Board practice tests", "SAT prep courses"]
+        },
+        {
+          "id": "college_essay",
+          "name": "College Application Essay",
+          "description": "Write compelling college application essays",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a 650-word Common App personal statement",
+            "Is your essay specific, personal, and does it reveal character?",
+            "Write a 250-word supplemental essay for a specific school prompt"
+          ],
+          "prerequisites": ["phase5.language.argumentative_essay"],
+          "resources": ["College essay prep books", "Essay review workshops", "Common App prompts"]
+        },
+        {
+          "id": "technical_writing",
+          "name": "Technical Writing",
+          "description": "Write technical reports, documentation, and professional communication",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a technical report documenting a lab experiment in standard format",
+            "Create user documentation for a simple software tool",
+            "Write a professional email proposing a project to a supervisor"
+          ],
+          "prerequisites": ["phase5.language.research_advanced"],
+          "resources": ["Technical writing guides", "IEEE documentation standards", "Professional writing samples"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science",
+      "skills": [
+        {
+          "id": "ap_biology",
+          "name": "AP Biology",
+          "description": "AP Biology level: molecular biology, evolution, ecology, physiology",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Explain the steps of DNA replication",
+            "Describe the electron transport chain and ATP synthesis",
+            "Analyze this evolutionary phylogeny and explain the relationships"
+          ],
+          "prerequisites": ["phase5.science.biology_full"],
+          "resources": ["AP Biology prep books", "Campbell Biology textbook", "AP Classroom", "Crash Course Biology"]
+        },
+        {
+          "id": "ap_chemistry",
+          "name": "AP Chemistry",
+          "description": "AP Chemistry level: thermodynamics, kinetics, equilibrium, electrochemistry",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Calculate ΔG for this reaction given ΔH and ΔS values",
+            "Write the equilibrium expression for this reaction and calculate K",
+            "Explain Le Chatelier's Principle and apply it to this system"
+          ],
+          "prerequisites": ["phase5.science.chemistry_full"],
+          "resources": ["AP Chemistry prep books", "Zumdahl Chemistry textbook", "AP Classroom"]
+        },
+        {
+          "id": "ap_physics",
+          "name": "AP Physics 1",
+          "description": "AP Physics 1 level: mechanics, waves, and electricity",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Solve this projectile motion problem: ball launched at 30° with v=20m/s",
+            "Calculate the net force on this object given multiple force vectors",
+            "Explain conservation of momentum with a collision example calculation"
+          ],
+          "prerequisites": ["phase5.science.physics_full"],
+          "resources": ["AP Physics 1 prep books", "Giancoli Physics textbook", "AP Classroom"]
+        }
+      ]
+    },
+    "social_studies": {
+      "name": "Social Studies",
+      "skills": [
+        {
+          "id": "ap_us_history",
+          "name": "AP US History",
+          "description": "AP US History level: thematic analysis and document-based questions",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write a Document Based Question (DBQ) essay using these 7 documents",
+            "Analyze the long-term causes of the Civil War using a HAPP framework",
+            "Compare and contrast the foreign policies of Theodore Roosevelt and Woodrow Wilson"
+          ],
+          "prerequisites": ["phase5.humanities.us_history_modern"],
+          "resources": ["AP US History prep books", "Gilder Lehrman Institute", "AP Classroom"]
+        },
+        {
+          "id": "ap_world_history",
+          "name": "AP World History",
+          "description": "AP World History level: global historical thinking and comparative analysis",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Compare the causes of World War I and World War II using CCOT essay format",
+            "Analyze how the Silk Road facilitated cultural exchange",
+            "Write a comparative essay on two different civilizations' responses to imperialism"
+          ],
+          "prerequisites": ["phase5.humanities.world_history_modern"],
+          "resources": ["AP World History prep books", "Strayer Ways of the World textbook", "AP Classroom"]
+        },
+        {
+          "id": "ap_economics",
+          "name": "AP Economics",
+          "description": "AP Micro and Macro Economics level analysis",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Draw and explain a supply and demand graph showing a price ceiling",
+            "Explain the money multiplier effect with a specific example",
+            "Analyze the impact of fiscal stimulus on aggregate demand"
+          ],
+          "prerequisites": ["phase5.humanities.economics_full"],
+          "resources": ["AP Economics prep books", "Mankiw Principles of Economics", "AP Classroom"]
+        }
+      ]
+    },
+    "electives": {
+      "name": "Electives",
+      "skills": [
+        {
+          "id": "computer_science",
+          "name": "Computer Science",
+          "description": "Programming basics through data structures and projects in Python/JavaScript",
+          "milestoneAge": 16,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Build a command-line Python program that solves a real problem",
+            "Implement a linked list or binary search tree from scratch",
+            "Create a web application using HTML, CSS, and JavaScript"
+          ],
+          "prerequisites": [],
+          "resources": ["CS50 Harvard course (free)", "Python.org tutorials", "freeCodeCamp", "Codecademy"]
+        },
+        {
+          "id": "engineering_design",
+          "name": "Engineering Design",
+          "description": "Design thinking, CAD basics, and build engineering projects",
+          "milestoneAge": 16,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Complete the full engineering design process for a problem you identify",
+            "Create a CAD model of a component using Fusion 360 or similar",
+            "Build and test a prototype; document what you changed and why"
+          ],
+          "prerequisites": [],
+          "resources": ["Autodesk Fusion 360 (free for students)", "Engineering design curricula", "Maker spaces"]
+        },
+        {
+          "id": "arts",
+          "name": "Arts",
+          "description": "Visual art, music theory, and creative writing portfolio",
+          "milestoneAge": 16,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Create a portfolio of 10+ original artworks demonstrating growth",
+            "Compose and perform a short musical piece",
+            "Write a 10+ page original short story or poetry collection"
+          ],
+          "prerequisites": [],
+          "resources": ["Art curriculum", "Music theory books", "Creative writing workshops", "YouTube tutorials"]
+        },
+        {
+          "id": "entrepreneurship",
+          "name": "Entrepreneurship",
+          "description": "Develop a business plan with marketing and financial projections",
+          "milestoneAge": 16,
+          "assessmentType": "project",
+          "assessmentPrompts": [
+            "Write a complete business plan for a business idea",
+            "Create a 3-year financial projection for your business",
+            "Pitch your business idea in a 5-minute presentation"
+          ],
+          "prerequisites": ["phase5.math.financial_math"],
+          "resources": ["Young Entrepreneurs Academy", "Business plan templates", "SCORE mentoring"]
+        },
+        {
+          "id": "philosophy",
+          "name": "Philosophy",
+          "description": "Study logic, ethics, and epistemology in depth",
+          "milestoneAge": 16,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Explain the relationship between knowledge, belief, and justification",
+            "Compare three major ethical frameworks: virtue ethics, deontology, utilitarianism",
+            "Write a philosophical argument for or against free will"
+          ],
+          "prerequisites": ["phase5.humanities.philosophy_ethics"],
+          "resources": ["Sophie's World", "Peter Kreeft Socratic Logic", "Stanford Encyclopedia of Philosophy"]
+        },
+        {
+          "id": "foreign_language",
+          "name": "Foreign Language",
+          "description": "Reach conversational fluency in Spanish, French, or Mandarin",
+          "milestoneAge": 16,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Hold a 5-minute conversation on a familiar topic in the target language",
+            "Read and summarize a native-language news article",
+            "Write a 1-page essay in the target language"
+          ],
+          "prerequisites": [],
+          "resources": ["Duolingo Plus", "Rosetta Stone", "Language tutors", "Immersion programs"]
+        }
+      ]
+    }
+  }
+}

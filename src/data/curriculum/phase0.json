@@ -1,0 +1,323 @@
+{
+  "id": "phase0",
+  "name": "Early Foundations",
+  "ageRange": "0-3",
+  "gradeEquivalent": "Pre-Pre-K",
+  "description": "Foundational development from birth through age 3, covering early cognitive, language, and motor skills.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "count_to_5",
+          "name": "Count to 5",
+          "description": "Count objects 1-5 with one-to-one correspondence",
+          "milestoneAge": 2,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Place 5 blocks in front of the child and ask them to count each one",
+            "Ask the child to give you 3 objects",
+            "Count with the child while pointing to each finger"
+          ],
+          "prerequisites": [],
+          "resources": ["Counting books", "Blocks and manipulatives", "Songs like 'Five Little Ducks'"]
+        },
+        {
+          "id": "count_to_10",
+          "name": "Count to 10",
+          "description": "Count objects 1-10 with one-to-one correspondence",
+          "milestoneAge": 3,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Place 10 objects and ask child to count each one, touching as they count",
+            "Ask child 'How many?' after counting a set of objects",
+            "Count fingers together 1-10"
+          ],
+          "prerequisites": ["count_to_5"],
+          "resources": ["Ten Apples Up On Top", "Counting Bears", "Number songs"]
+        },
+        {
+          "id": "number_recognition_10",
+          "name": "Number Recognition 0-10",
+          "description": "Recognize written numerals 0-10",
+          "milestoneAge": 3,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show number flashcards 0-10 in random order and ask child to name each",
+            "Point to numbers on a number line and ask what they are",
+            "Find the number 7 in this set of numbers"
+          ],
+          "prerequisites": ["count_to_10"],
+          "resources": ["Number flashcards", "Foam bath numbers", "Number puzzles"]
+        },
+        {
+          "id": "shapes_basic",
+          "name": "Basic Shapes",
+          "description": "Identify circle, square, triangle, and rectangle",
+          "milestoneAge": 2,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show shape cards and ask child to name each shape",
+            "Ask child to point to the circle/square/triangle/rectangle in the room",
+            "Sort a pile of shape blocks by shape name"
+          ],
+          "prerequisites": [],
+          "resources": ["Shape sorter toys", "Shape books", "Drawing shapes together"]
+        },
+        {
+          "id": "colors_primary",
+          "name": "Primary Colors",
+          "description": "Name red, blue, yellow, green, orange, purple, black, and white",
+          "milestoneAge": 2,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show colored objects and ask 'What color is this?'",
+            "Ask child to find something red/blue/yellow in the room",
+            "Sort crayons by color while naming each"
+          ],
+          "prerequisites": [],
+          "resources": ["Color books", "Crayons", "Color sorting games"]
+        },
+        {
+          "id": "size_concepts",
+          "name": "Size Concepts",
+          "description": "Understand big/small, more/less, same/different",
+          "milestoneAge": 2,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Show two objects of different sizes and ask 'Which is bigger?'",
+            "Show two groups of objects and ask 'Which has more?'",
+            "Show two identical objects and ask if they are the same or different"
+          ],
+          "prerequisites": [],
+          "resources": ["Nesting cups", "Size comparison books", "Everyday objects"]
+        },
+        {
+          "id": "patterns_basic",
+          "name": "Basic Patterns",
+          "description": "Identify and continue simple AB patterns",
+          "milestoneAge": 3,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Create a red-blue-red-blue pattern with blocks and ask what comes next",
+            "Clap-stomp-clap-stomp and ask child to continue",
+            "Make a big-small-big-small pattern and ask what comes next"
+          ],
+          "prerequisites": ["size_concepts"],
+          "resources": ["Pattern blocks", "Bead stringing", "Linking cubes"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "alphabet_recognition",
+          "name": "Uppercase Alphabet Recognition",
+          "description": "Recognize all 26 uppercase letters",
+          "milestoneAge": 3,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show alphabet flashcards in random order, ask child to name each letter",
+            "Point to letters on an ABC chart and ask their names",
+            "Find the letter 'M' on this page of letters"
+          ],
+          "prerequisites": [],
+          "resources": ["Alphabet magnets", "ABC books", "Alphabet puzzles", "Leap Frog Letter Factory"]
+        },
+        {
+          "id": "alphabet_lowercase",
+          "name": "Lowercase Alphabet Recognition",
+          "description": "Recognize all 26 lowercase letters",
+          "milestoneAge": 3,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show lowercase letter flashcards in random order",
+            "Match uppercase to lowercase letter pairs",
+            "Find the lowercase 'a' on this page"
+          ],
+          "prerequisites": ["alphabet_recognition"],
+          "resources": ["Lowercase alphabet flashcards", "Matching games", "Letter books"]
+        },
+        {
+          "id": "letter_sounds_basic",
+          "name": "Basic Letter Sounds",
+          "description": "Associate letters with their primary sounds (A says /a/)",
+          "milestoneAge": 3,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show a letter card and ask 'What sound does this letter make?'",
+            "Say a sound and ask 'What letter makes this sound?'",
+            "Which letter says /b/ like in ball?"
+          ],
+          "prerequisites": ["alphabet_recognition"],
+          "resources": ["Leap Frog Letter Factory DVD", "Phonics apps", "Starfall.com", "Letter-sound cards"]
+        },
+        {
+          "id": "name_recognition",
+          "name": "Name Recognition",
+          "description": "Recognize own name in writing",
+          "milestoneAge": 2,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Show child their name on a card mixed with other names and ask them to find it",
+            "Put name labels on belongings and ask child to identify which is theirs",
+            "Show two name cards and ask which one says their name"
+          ],
+          "prerequisites": [],
+          "resources": ["Name label activities", "Name cards", "Personalized books"]
+        },
+        {
+          "id": "book_handling",
+          "name": "Book Handling Skills",
+          "description": "Understands books go left-to-right, front-to-back; holds book correctly",
+          "milestoneAge": 2,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Hand child a book upside down and see if they correct it",
+            "Ask child to show you where we start reading on this page",
+            "Ask child to turn to the next page"
+          ],
+          "prerequisites": [],
+          "resources": ["Board books", "Shared reading time", "Library visits"]
+        },
+        {
+          "id": "nursery_rhymes",
+          "name": "Nursery Rhymes",
+          "description": "Know 10+ nursery rhymes from memory",
+          "milestoneAge": 3,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Start a nursery rhyme and let child finish it",
+            "Ask child to recite their favorite nursery rhyme",
+            "Which words rhyme in 'Humpty Dumpty sat on a wall, Humpty Dumpty had a great fall'?"
+          ],
+          "prerequisites": [],
+          "resources": ["Mother Goose books", "Nursery rhyme songs", "Fingerplay rhymes"]
+        },
+        {
+          "id": "vocabulary_300",
+          "name": "Vocabulary 300+ Words",
+          "description": "Understands and uses 300+ spoken words",
+          "milestoneAge": 3,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Observe child's spontaneous speech for variety of vocabulary",
+            "Show pictures and ask child to name/describe them",
+            "Ask child to describe what they see in a picture book"
+          ],
+          "prerequisites": [],
+          "resources": ["Read-aloud books daily", "Conversation and naming objects", "Songs and rhymes"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science & World",
+      "skills": [
+        {
+          "id": "animals_basic",
+          "name": "Basic Animals",
+          "description": "Name 20+ common animals",
+          "milestoneAge": 2,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show animal picture cards and ask child to name each",
+            "What animal says 'moo'? 'woof'? 'meow'?",
+            "Can you name 5 animals that live in the ocean?"
+          ],
+          "prerequisites": [],
+          "resources": ["Animal books", "Animal puzzles", "Zoo or farm visits", "Animal figurines"]
+        },
+        {
+          "id": "body_parts",
+          "name": "Body Parts",
+          "description": "Name 10+ body parts",
+          "milestoneAge": 2,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Ask child to touch their nose, ears, knees, etc.",
+            "Play 'Head, Shoulders, Knees and Toes'",
+            "Point to body parts in a picture and ask child to name them"
+          ],
+          "prerequisites": [],
+          "resources": ["Body parts books", "Body song games", "Mirror activities"]
+        },
+        {
+          "id": "seasons",
+          "name": "Four Seasons",
+          "description": "Understand and identify the 4 seasons",
+          "milestoneAge": 3,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What season is it right now? How do you know?",
+            "What season is it when there's snow?",
+            "What do we wear in summer vs winter?"
+          ],
+          "prerequisites": [],
+          "resources": ["Season books", "Season sorting activities", "Nature walks each season"]
+        },
+        {
+          "id": "weather_types",
+          "name": "Weather Types",
+          "description": "Identify sunny, rainy, cloudy, and snowy weather",
+          "milestoneAge": 2,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Look outside — what is the weather today?",
+            "Show weather picture cards and ask child to identify each",
+            "What do we need to wear when it's raining?"
+          ],
+          "prerequisites": [],
+          "resources": ["Weather chart", "Weather books", "Daily weather observation"]
+        }
+      ]
+    },
+    "motor": {
+      "name": "Fine Motor & Pre-Writing",
+      "skills": [
+        {
+          "id": "pencil_grip",
+          "name": "Pencil Grip",
+          "description": "Uses correct pencil or crayon grip (tripod grip)",
+          "milestoneAge": 3,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Observe child holding a crayon — are they using a tripod grip?",
+            "Show correct grip and ask child to copy",
+            "Can child control the crayon to stay within general areas?"
+          ],
+          "prerequisites": [],
+          "resources": ["Triangular crayons", "Grip training tools", "Play-Doh for finger strength"]
+        },
+        {
+          "id": "drawing_shapes",
+          "name": "Draw Basic Shapes",
+          "description": "Draw a circle, horizontal line, and cross/plus sign",
+          "milestoneAge": 3,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Ask child to draw a circle",
+            "Ask child to draw a straight line across the page",
+            "Ask child to draw a plus sign"
+          ],
+          "prerequisites": ["pencil_grip"],
+          "resources": ["Large paper and crayons", "Tracing activities", "Drawing apps"]
+        },
+        {
+          "id": "tracing_letters",
+          "name": "Trace Uppercase Letters",
+          "description": "Trace all uppercase letters with pencil or crayon",
+          "milestoneAge": 3,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Provide dotted uppercase letter tracing sheets and observe child's tracing",
+            "Can child stay on the dotted lines?",
+            "Ask child to trace their name in uppercase"
+          ],
+          "prerequisites": ["drawing_shapes", "alphabet_recognition"],
+          "resources": ["Tracing worksheets", "Handwriting Without Tears materials", "Trace-and-erase boards"]
+        }
+      ]
+    }
+  }
+}

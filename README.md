@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏫 SoderlundAcademy
 
-## Getting Started
+A self-hosted homeschool curriculum tracker and testing platform for the Soderlund family. Built to run on `soderlund.home` and track each child's progress from birth through age 16.
 
-First, run the development server:
+## Philosophy
+
+- **Start early, move fast.** Children begin learning shapes, colors, numbers, and letters well before kindergarten age.
+- **Get ahead, then breathe.** Once the head start is established, shift to curiosity-driven learning at a relaxed pace.
+- **Stay accountable.** Annual grade-equivalent testing ensures proficiency in all public school subject areas.
+
+## Features
+
+- 📚 **7 Curriculum Phases** — Birth → Age 16, with 200+ tracked skills
+- 🎯 **Skill Assessment Tool** — Guided prompts for each skill (observation / verbal / written / project)
+- 📊 **Annual Review System** — Grade-equivalent scoring with year-over-year comparison
+- 🌳 **Skill Tree View** — Visual progress tracking per student per subject
+- 📅 **Progress Timeline** — Milestone tracking from day one
+- 🌙 **Dark Mode** — Because late-night lesson planning is real
+
+## Curriculum Phases
+
+| Phase | Age Range | Equivalent |
+|-------|-----------|------------|
+| Phase 0 | 0–3 | Early Foundations |
+| Phase 1 | 3–5 | Pre-K Accelerated |
+| Phase 2 | 4–6 | Kindergarten+ Mastery |
+| Phase 3 | 6–9 | 1st–3rd Grade |
+| Phase 4 | 9–12 | 4th–6th Grade |
+| Phase 5 | 12–14 | 7th–9th Grade |
+| Phase 6 | 14–16 | 10th–11th + AP Tracks |
+
+## Setup
+
+### Prerequisites
+- Node.js 18+
+- npm
+
+### Install & Run
+
+```bash
+git clone https://github.com/Gigadad11/SoderlundAcademy.git
+cd SoderlundAcademy
+npm install
+npm run build
+npm start
+```
+
+App runs on port 3000 by default. Access at `http://soderlund.home:3000`.
+
+### Run as a systemd service
+
+```bash
+sudo cp soderlund-academy.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable soderlund-academy
+sudo systemctl start soderlund-academy
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Data Storage
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All data is stored in a local SQLite database at `./soderlund-academy.db`. No cloud, no external dependencies. Back it up with the rest of the Pi.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js 16](https://nextjs.org/) — App Router, Server Actions
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [shadcn/ui](https://ui.shadcn.com/) (base-ui)
+- [better-sqlite3](https://github.com/WiseLibs/better-sqlite3)

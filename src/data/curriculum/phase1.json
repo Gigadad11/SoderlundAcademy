@@ -1,0 +1,421 @@
+{
+  "id": "phase1",
+  "name": "Pre-K Accelerated",
+  "ageRange": "3-5",
+  "gradeEquivalent": "Pre-K",
+  "description": "Accelerated Pre-K curriculum for ages 3-5, covering foundational academic skills ahead of Kindergarten.",
+  "subjects": {
+    "math": {
+      "name": "Math",
+      "skills": [
+        {
+          "id": "count_to_20",
+          "name": "Count to 20",
+          "description": "Count to 20 with 1:1 correspondence",
+          "milestoneAge": 4,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Place 20 objects and ask child to count each one, pointing as they count",
+            "Count from 1 to 20 together",
+            "Start at 11 and count to 20"
+          ],
+          "prerequisites": ["phase0.math.count_to_10"],
+          "resources": ["Counting bears", "Linking cubes", "Number songs to 20"]
+        },
+        {
+          "id": "count_to_100",
+          "name": "Rote Count to 100",
+          "description": "Rote count to 100 by ones",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Count from 1 to 100",
+            "Start counting at 37 and count to 50",
+            "What comes after 79? After 89? After 99?"
+          ],
+          "prerequisites": ["count_to_20"],
+          "resources": ["Hundred chart", "Counting videos", "100 Days of School activities"]
+        },
+        {
+          "id": "count_by_10s",
+          "name": "Count by 10s to 100",
+          "description": "Skip count by 10s to 100",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Count by 10s to 100",
+            "What comes after 60 when counting by 10s?",
+            "I have 3 groups of 10. How many is that? (count by 10s to find out)"
+          ],
+          "prerequisites": ["count_to_100"],
+          "resources": ["Hundred chart", "10-frame cards", "Counting by 10s songs"]
+        },
+        {
+          "id": "number_recognition_20",
+          "name": "Read/Write Numerals 0-20",
+          "description": "Read and write numerals 0-20",
+          "milestoneAge": 5,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Show number cards 0-20 in random order and ask child to read each",
+            "Dictate numbers 0-20 and ask child to write them",
+            "Write the number that comes after 14"
+          ],
+          "prerequisites": ["phase0.math.number_recognition_10"],
+          "resources": ["Number writing worksheets", "Number stamps", "Whiteboard practice"]
+        },
+        {
+          "id": "addition_concept",
+          "name": "Addition Concept",
+          "description": "Understand 'putting together' = addition; solve addition to 5",
+          "milestoneAge": 4,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "I have 2 apples and I get 1 more. How many apples do I have?",
+            "Put 3 blocks together with 2 blocks. How many total?",
+            "Write 1 + 3 = ? using objects to solve"
+          ],
+          "prerequisites": ["count_to_20"],
+          "resources": ["Counting manipulatives", "Addition picture books", "Simple number lines"]
+        },
+        {
+          "id": "subtraction_concept",
+          "name": "Subtraction Concept",
+          "description": "Understand 'taking away' = subtraction; solve subtraction within 5",
+          "milestoneAge": 4,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "I have 4 cookies and eat 2. How many are left?",
+            "Place 5 objects and take away 3. How many remain?",
+            "Write 5 - 2 = ? using objects to solve"
+          ],
+          "prerequisites": ["addition_concept"],
+          "resources": ["Manipulatives for takeaway", "Subtraction stories", "Number lines"]
+        },
+        {
+          "id": "measurement_basic",
+          "name": "Basic Measurement",
+          "description": "Compare lengths (longer/shorter) and weights (heavier/lighter)",
+          "milestoneAge": 4,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Show two pencils of different lengths. Which is longer?",
+            "Hold a book and a crayon. Which is heavier?",
+            "Put these items in order from shortest to longest"
+          ],
+          "prerequisites": [],
+          "resources": ["Balance scale", "Measuring with non-standard units", "Comparison books"]
+        },
+        {
+          "id": "time_basic",
+          "name": "Basic Time Concepts",
+          "description": "Understand morning/afternoon/night; name days of the week",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Is it morning, afternoon, or night right now?",
+            "Say the days of the week in order",
+            "What day comes after Wednesday?"
+          ],
+          "prerequisites": [],
+          "resources": ["Days of the week song", "Daily schedule chart", "Calendar time"]
+        },
+        {
+          "id": "money_coins",
+          "name": "Coin Identification",
+          "description": "Identify penny, nickel, dime, and quarter by name",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show each coin and ask 'What coin is this?'",
+            "Point to the dime in this set of coins",
+            "Which coin is worth the most?"
+          ],
+          "prerequisites": [],
+          "resources": ["Real coins", "Coin sorting activities", "Money books for kids"]
+        },
+        {
+          "id": "geometry_2d",
+          "name": "2D Shapes",
+          "description": "Name and describe circle, square, triangle, rectangle, hexagon, and oval",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name this shape and tell me something about it (sides, corners)",
+            "How many sides does a hexagon have?",
+            "Find a shape in the room that is a rectangle"
+          ],
+          "prerequisites": ["phase0.math.shapes_basic"],
+          "resources": ["Shape books", "Pattern blocks", "Shape sorting activities"]
+        },
+        {
+          "id": "geometry_3d",
+          "name": "3D Shapes",
+          "description": "Identify sphere, cube, cone, and cylinder",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show 3D shape manipulatives and ask child to name each",
+            "What 3D shape is a can of soup?",
+            "Which of these shapes can roll? Which can stack?"
+          ],
+          "prerequisites": ["geometry_2d"],
+          "resources": ["3D shape manipulatives", "Everyday objects matching", "3D shape books"]
+        }
+      ]
+    },
+    "language": {
+      "name": "Reading & Language",
+      "skills": [
+        {
+          "id": "phonics_cvc",
+          "name": "CVC Words",
+          "description": "Blend and read CVC (consonant-vowel-consonant) words like cat, dog, sit, hop",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read these CVC words: cat, dog, sit, hop, fun",
+            "What word do these sounds make? /c/ /a/ /t/",
+            "Read the words in this Level 1 reader"
+          ],
+          "prerequisites": ["phase0.language.letter_sounds_basic"],
+          "resources": ["Bob Books Set 1", "Starfall.com", "Phonics readers", "Word family games"]
+        },
+        {
+          "id": "sight_words_50",
+          "name": "50 Sight Words",
+          "description": "Read 50 Dolch pre-primer and primer sight words",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Show sight word flashcards and ask child to read each",
+            "Find the word 'the' on this page",
+            "Read these sentences using sight words"
+          ],
+          "prerequisites": ["phase0.language.alphabet_recognition"],
+          "resources": ["Dolch word flashcards", "Sight word games", "BOB Books", "Reading eggs app"]
+        },
+        {
+          "id": "phonemic_awareness",
+          "name": "Phonemic Awareness",
+          "description": "Rhyme, alliteration, segment syllables in words",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Does cat rhyme with hat? Does dog rhyme with fog?",
+            "How many syllables in 'elephant'? Clap it out.",
+            "Say a word that starts with the same sound as 'ball'"
+          ],
+          "prerequisites": ["phase0.language.nursery_rhymes"],
+          "resources": ["Phonemic awareness songs", "Syllable clapping games", "Rhyming books"]
+        },
+        {
+          "id": "print_concepts",
+          "name": "Print Concepts",
+          "description": "Understand spaces between words, punctuation, and what a sentence is",
+          "milestoneAge": 4,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Point to where one word ends and another begins",
+            "What does this mark mean? (show period/question mark)",
+            "Point to the first word in this sentence"
+          ],
+          "prerequisites": ["phase0.language.book_handling"],
+          "resources": ["Big books for shared reading", "Sentence strips", "Interactive writing"]
+        },
+        {
+          "id": "read_simple_books",
+          "name": "Read Level 1 Books",
+          "description": "Read Level 1 readers independently with accuracy",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Read this Level 1 reader aloud",
+            "Assess accuracy: how many words read correctly?",
+            "What was the book about? (comprehension check)"
+          ],
+          "prerequisites": ["phonics_cvc", "sight_words_50"],
+          "resources": ["BOB Books", "I Can Read Level 1", "Elephant and Piggie books", "Step Into Reading Level 1"]
+        },
+        {
+          "id": "writing_name",
+          "name": "Write Own Name",
+          "description": "Write own first name correctly with appropriate letter size",
+          "milestoneAge": 4,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write your name on this paper",
+            "Can you write your first and last name?",
+            "Write your name without looking at a model"
+          ],
+          "prerequisites": ["phase0.motor.tracing_letters"],
+          "resources": ["Name tracing sheets", "Whiteboard practice", "Name stamps"]
+        },
+        {
+          "id": "write_letters",
+          "name": "Write All Letters",
+          "description": "Write all uppercase and lowercase letters legibly",
+          "milestoneAge": 5,
+          "assessmentType": "written",
+          "assessmentPrompts": [
+            "Write the uppercase and lowercase alphabet from memory",
+            "Write these dictated letters: Q, z, M, b, G, p",
+            "Write the letters in your name"
+          ],
+          "prerequisites": ["phase0.motor.tracing_letters"],
+          "resources": ["Handwriting Without Tears", "Letter writing worksheets", "Practice journals"]
+        },
+        {
+          "id": "oral_storytelling",
+          "name": "Oral Storytelling",
+          "description": "Retell a simple story with beginning, middle, and end",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Tell me what happened in the beginning, middle, and end of that story",
+            "Tell me a story you made up",
+            "What happened first? Then what? How did it end?"
+          ],
+          "prerequisites": ["phase0.language.vocabulary_300"],
+          "resources": ["Story sequencing cards", "Picture books", "Story starters"]
+        }
+      ]
+    },
+    "science": {
+      "name": "Science",
+      "skills": [
+        {
+          "id": "scientific_method_basic",
+          "name": "Basic Scientific Method",
+          "description": "Understand observe → predict → test → result cycle",
+          "milestoneAge": 5,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "What do you think will happen if we drop this in water? (predict)",
+            "What did you observe? What happened?",
+            "Was your prediction right? What did you learn?"
+          ],
+          "prerequisites": [],
+          "resources": ["Simple kitchen experiments", "Science experiment books for kids", "Nature observations"]
+        },
+        {
+          "id": "plants_lifecycle",
+          "name": "Plant Lifecycle",
+          "description": "Understand seed → sprout → plant → flower → seed",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Put these plant lifecycle pictures in order",
+            "What does a seed need to grow?",
+            "What comes after a flower in the plant lifecycle?"
+          ],
+          "prerequisites": [],
+          "resources": ["Plant a bean seed", "Lifecycle books", "Plant lifecycle sequencing cards"]
+        },
+        {
+          "id": "animals_lifecycle",
+          "name": "Animal Lifecycles",
+          "description": "Understand basic animal lifecycles (butterfly, frog)",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Put the butterfly lifecycle in order: egg, caterpillar, chrysalis, butterfly",
+            "What does a tadpole turn into?",
+            "Name the 4 stages of the butterfly lifecycle"
+          ],
+          "prerequisites": [],
+          "resources": ["Butterfly lifecycle kit", "Eric Carle's Very Hungry Caterpillar", "Lifecycle books"]
+        },
+        {
+          "id": "five_senses",
+          "name": "Five Senses",
+          "description": "Name and use all 5 senses for scientific observation",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name the 5 senses and which body part we use for each",
+            "Describe this apple using all 5 senses",
+            "Which sense would you use to tell if food is hot?"
+          ],
+          "prerequisites": [],
+          "resources": ["Five senses activities", "Sensory bins", "Observation journals"]
+        },
+        {
+          "id": "magnets_basic",
+          "name": "Magnets",
+          "description": "Understand that magnets attract and repel; some things are magnetic",
+          "milestoneAge": 5,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "Test these objects with a magnet. Which ones stick?",
+            "What happens when you put two magnets together?",
+            "Why did the paper clip stick to the magnet?"
+          ],
+          "prerequisites": [],
+          "resources": ["Magnets and objects kit", "Magnet books", "Exploration with fridge magnets"]
+        }
+      ]
+    },
+    "social_studies": {
+      "name": "Social Studies",
+      "skills": [
+        {
+          "id": "community_helpers",
+          "name": "Community Helpers",
+          "description": "Name 10+ community helpers and their roles",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Name 10 people who help our community",
+            "What does a firefighter do?",
+            "Who would you call if someone was hurt?"
+          ],
+          "prerequisites": [],
+          "resources": ["Community helpers books", "Field trips", "Community helper role play"]
+        },
+        {
+          "id": "map_basic",
+          "name": "Basic Maps",
+          "description": "Understand maps represent real places; identify home on a simple map",
+          "milestoneAge": 5,
+          "assessmentType": "observation",
+          "assessmentPrompts": [
+            "What is a map? What is it used for?",
+            "Show child a simple neighborhood map. Can they find your house?",
+            "Draw a simple map of your bedroom"
+          ],
+          "prerequisites": [],
+          "resources": ["Simple map activities", "Draw a map of home", "Google Maps exploration"]
+        },
+        {
+          "id": "family_structures",
+          "name": "Family Structures",
+          "description": "Understand and describe different types of families",
+          "milestoneAge": 4,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "Tell me about your family",
+            "Can families look different from each other?",
+            "Name some people who might be in a family"
+          ],
+          "prerequisites": [],
+          "resources": ["Family structure books", "Family tree activity", "Photo albums"]
+        },
+        {
+          "id": "calendar_skills",
+          "name": "Calendar Skills",
+          "description": "Read a monthly calendar; identify today, yesterday, and tomorrow",
+          "milestoneAge": 5,
+          "assessmentType": "verbal",
+          "assessmentPrompts": [
+            "What is today's date?",
+            "What day was yesterday? What day is tomorrow?",
+            "How many days until Saturday?"
+          ],
+          "prerequisites": ["time_basic"],
+          "resources": ["Calendar time routine", "Monthly calendar", "Days of week activities"]
+        }
+      ]
+    }
+  }
+}
